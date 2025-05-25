@@ -1,1 +1,1 @@
-Welcome to the neobytes wiki!
+Welcome to the Neobytes wiki!
